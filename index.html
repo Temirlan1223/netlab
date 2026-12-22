@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>NetLab · Компьютерные сети</title>
+<!doctype html><html lang="ru"><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1,viewport-fit=cover"><title>NetLab · Компьютерные сети</title>
 <style>
 *{box-sizing:border-box}body{overflow-x:clip;--bg:#090e19;--card:#111927;--line:#233044;--fg:#f2f6ff;--dim:#9cabc2;--mint:#58ead0;--soft:#1a2537;margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,sans-serif}
 body.light{--bg:#eff4fa;--card:white;--line:#d8e1ee;--fg:#142438;--dim:#54657b;--mint:#007665;--soft:#e9f0f8}
@@ -19,6 +19,33 @@ dialog{width:min(390px,92%);padding:24px}dialog::backdrop{background:#020715aa;b
 #help{color:var(--mint);background:color-mix(in srgb,var(--mint) 10%,transparent);border-radius:12px;padding:9px 12px;font-weight:600;gap:6px;float:right;font-size:14px}.paper>.row:first-of-type{min-height:40px;padding-right:8px}.paper h2{clear:both}#tip{padding:14px;background:var(--soft);border-radius:12px;margin-bottom:14px;overflow-wrap:anywhere}#tip button{color:var(--mint);margin-top:8px;text-decoration:underline}
 #prev:disabled{opacity:.45}#prev,#next{height:48px}.numbers{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;max-height:55dvh;overflow:auto;padding:4px;margin-top:12px}.numbers button{justify-content:center;padding:10px 0}.current{outline:2px solid var(--mint)}.jump{font-size:13px}#feed{font-size:13px}
 @media(max-width:500px){.modes{margin-bottom:14px}.summary{margin:0 0 14px;padding:3px 0}.summary small,.reset{font-size:12px}.reset svg{width:16px}#lang span{padding:7px 5px}header{gap:5px}header button:first-child{font-size:20px;gap:4px}.logo svg{width:26px}.paper>.row:first-of-type{flex-wrap:wrap;gap:2px}#help{font-size:13px;padding:8px}.actions button{gap:5px;font-size:14px}.jump{font-size:12px;padding:9px 6px}#quiz>.row>button:first-child{font-size:14px;gap:5px}#prev,#next{padding:10px}.paper h2{font-size:19px;margin:12px 0}.option{padding:8px}.actions{margin-top:12px}}
+body{--bg:#0b181f;--card:#132630;--fg:#eef6ff;--soft:#153e3a;--gold:#ffe095;--warm:#3f341e;--red:#ffb8aa;--line:#29414a;--dim:#acc2ca;--mint:#62e6c1;--bad:#53292f;color-scheme:dark;font-family:"Segoe UI Variable","Segoe UI",system-ui,sans-serif;-webkit-tap-highlight-color:transparent;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+body.light{--bg:#f2f6f6;--fg:#132e37;--line:#dae5e6;--mint:#006e60;--soft:#ddf6ec;--dim:#536c76;--gold:#895400;--warm:#fff4d5;--red:#a1322b;--bad:#ffe5de;color-scheme:light}
+.hero{background:radial-gradient(ellipse at 76% 65%,#166362,transparent 48%),linear-gradient(107deg,#08242e,#0d3e47);box-shadow:0 10px 25px #062e3520;border:none}
+.hero:before{content:'';position:absolute;inset:0;background-image:radial-gradient(#a3fff64a 1px,transparent 1px);background-size:21px 21px;mask-image:linear-gradient(90deg,transparent 28%,black);z-index:-2}
+.hero .cta{background:#a3f9cf;color:#073a35}.tag{color:#8ef1d6}.stats{color:#c0d6df}
+button,select{min-height:44px;touch-action:manipulation}.panel:not(.hero){box-shadow:0 3px 8px #12344905,0 14px 30px #12344906}
+.light .icon,.light .stars{filter:none}.modes .icon,#help{background:var(--warm);color:var(--gold)}.modes button:last-child .icon{background:var(--bad);color:var(--red)}.light .reset,.reset{color:var(--red)}
+.light .stars{color:#996000}.track,.option span{background:var(--bg)}#quiz>.track{background:var(--line)}
+#lang .on{background:var(--fg);color:var(--card)}#next,.paper .cta{background:#007666;color:#fff}
+.option{font-weight:500;scroll-margin:12px 0 100px}.option span{font-weight:700}.option.good,.option.reveal,.numbers .good{background:var(--soft);border-color:#19be96;color:var(--fg)}
+.option.good span,.option.reveal span{background:#087362;color:white}.option.bad,.numbers .bad{background:var(--bad);color:var(--fg);border-color:#b54336}.option.bad span{background:#b54336;color:white}
+.option.reveal{box-shadow:inset 0 0 0 1px #19be96}.option.reveal:after{content:'✓';margin-left:auto;font-weight:800;color:var(--mint)}
+#help[aria-pressed=true]{background:var(--soft);color:var(--mint)}
+@media(max-width:700px){
+header,main{width:calc(100% - 24px)}header{height:66px}header .box{justify-content:center;min-width:44px}
+.paper{padding:14px 12px 0}.paper:has(.cta:only-of-type:not(#next)){padding-bottom:14px}
+#quiz>.track{margin:8px 0 12px}.paper h2{font-size:clamp(17px,4.7vw,21px);margin:12px 0 14px;line-height:1.32}
+.option{min-height:50px;margin:8px 0;padding:9px;gap:10px;line-height:1.35;font-size:16px}.option span{width:30px;height:30px}
+.paper .actions{position:sticky;bottom:0;background:var(--card);z-index:2;padding:10px 0 max(14px,env(safe-area-inset-bottom));box-shadow:0 -6px 9px var(--card);margin-top:10px;display:grid;grid-template-columns: minmax(0,2fr) minmax(0,3fr);gap:10px}
+#prev,#next{justify-content:center;font-weight:650;padding:6px;font-size:15px;height:auto;min-height:48px;line-height:1.15}
+#quiz footer{margin-top:6px;padding-bottom:0}#quiz footer button{margin:auto}
+#help{padding:8px 11px;font-size:14px}.paper>.row:first-of-type{min-height:44px}
+#quiz>.row>button:first-child{line-height:1.2;text-align:left}.jump{flex-shrink:0}
+.numbers{max-height:60dvh}.numbers button{font-size:14px}.numbers .good{color:var(--mint)}.numbers .bad{color:var(--red)}dialog{padding:16px}
+}
+@media(max-width:360px){.paper{padding-inline:9px}.option{font-size:15px}.modes button,.level{padding:11px}.level b{font-size:14px}.stars{font-size:10px}.hero h1{font-size:21px}.hero .cta{font-size:14px;padding:12px 8px}.stats{gap:7px}.stats b{font-size:12px}.stats,.summary small{font-size:11px}#next,#prev{font-size:13px}.jump{font-size:11px}.row #feed{font-size:11px}}
+@media(hover:none){button:enabled:hover{filter:none;border-color:var(--line)}.level:hover,.modes button:hover{transform:none}.option.reveal:enabled:hover{border-color:#19be96}}
 </style>
 <header><button class=logo onclick="home()"><svg viewBox="0 0 32 32"><path d="M3 10 16 3 29 10 16 17Z M3 16 16 23 29 16 M3 22 16 29 29 22"/></svg>NetLab</button><button class=box id=lang onclick="db.kk=!db.kk;refresh()"></button><button class=box id=theme onclick="db.dark=db.dark===false;refresh()"></button><button class=box id=settings onclick="prefs()"></button></header>
 <main></main><dialog></dialog>
@@ -26,7 +53,7 @@ dialog{width:min(390px,92%);padding:24px}dialog::backdrop{background:#020715aa;b
 const paths={arrow:'M4 12h16m-7-7 7 7-7 7',back:'M20 12H4m7-7-7 7 7 7',mix:'M3 6h3c5 0 7 12 12 12h3m-3-3 3 3-3 3M3 18h3q2 0 4-3m4-6q2-3 4-3h3m-3-3 3 3-3 3',error:'M3 11a9 9 0 1 1 2 7M3 5v6h6m3-3v5m0 3v.1',sun:'M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0',moon:'M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11',settings:'M3 7h10m4 0h4M3 17h4m4 0h10M17 7a2 2 0 1 1-4 0 2 2 0 1 1 4 0M11 17a2 2 0 1 1-4 0 2 2 0 1 1 4 0',yes:'M4 12l5 5L20 6',no:'M6 6l12 12M18 6 6 18',hint:'M9 18h6c0-4 4-4 4-9a7 7 0 1 0-14 0c0 5 4 5 4 9m1 3h4'}
 const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+paths[k]+'"/></svg>', $=s=>document.querySelector(s),main=$('main'),dlg=$('dialog'),key='netlab-v1'
 let db;try{db=JSON.parse(localStorage.getItem(key))||{}}catch{db={}}
-db.runs??={};db.results??={}
+db.dark??=false;db.runs??={};db.results??={}
 let mode=null,r,frame,filter=0
 const t=(ru,kk)=>db.kk?kk:ru,save=()=>{try{localStorage.setItem(key,JSON.stringify(db))}catch{}},errors=()=>Object.keys(db.results).filter(i=>!db.results[i]).map(Number),nameOf=m=>m==='mix'?t('Вперемешку','Аралас'):m==='errors'?t('Работа над ошибками','Қатемен жұмыс'):t('Уровень ','Деңгей ')+(Number(m)+1),bar=(a,b)=>'<div class="track"><i style="width:'+100*a/b+'%"></i></div>',stars=l=>'<span class="stars" style="--color:'+['','#54e3c5','#ffc873','#ff9286'][l]+'">'+'★'.repeat(l)+'</span>'
 function refresh(){Q=db.kk?K:RU;document.documentElement.lang=db.kk?'kk':'ru';document.title='NetLab · '+t('Компьютерные сети','Компьютерлік желілер');save();document.body.className=(db.dark===false?'light ':'')+(db.noanim?'still':'');$('#lang').innerHTML='<span class="'+(!db.kk?'on':'')+'">РУС</span><span class="'+(db.kk?'on':'')+'">ҚАЗ</span>';$('#theme').innerHTML=icon(db.dark===false?'moon':'sun');$('#theme').ariaLabel=t('Сменить тему','Түсті өзгерту');$('#settings').innerHTML=icon('settings');$('#settings').ariaLabel=t('Настройки','Баптаулар');mode===null?home():quiz()}
@@ -54,32 +81,24 @@ let card=$('article')
 if(id===undefined){card.innerHTML='<h2>'+(!n?t('Ошибок пока нет','Әзірге қате жоқ'):t('Верно','Дұрыс')+' · '+Object.values(r.answers).filter(a=>a.ok).length+' / '+n)+'</h2><button class=cta onclick="home()">'+t('К уровням','Деңгейлерге')+'</button>';return}
 let [q,opts,correct,l]=Q[id],order=r.orders[id]??=shuffle(opts.map((_,i)=>i));save()
 card.innerHTML=`<div class=row><small>№ ${id+1} &nbsp; ${stars(l)}</small><span id=feed role=status></span></div><h2 lang="${db.kk?'kk':'ru'}"></h2><div id=opts lang="${db.kk?'kk':'ru'}"></div><div class="row actions"><button class=box id=prev onclick="moveToQuestion(r.pos-1)" ${r.pos?'':'disabled'}>${icon('back')}${t('Назад','Артқа')}</button><button class=cta id=next onclick="advance()"></button></div>`
-card.insertAdjacentHTML('afterbegin',`<button id=help onclick="hint()" aria-expanded="false">${icon('hint')}${t('Подсказка','Көмек')}</button>`)
-card.querySelector('h2').insertAdjacentHTML('afterend','<div hidden id=tip></div>')
+card.insertAdjacentHTML('afterbegin',`<button id=help onclick="hint()" aria-pressed="false">${icon('hint')}${t('Подсказка','Көмек')}</button>`)
+
 updateNext()
 card.querySelector('h2').textContent=q
 order.forEach((o,j)=>{let b=document.createElement('button');b.className='box option';b.innerHTML='<span>'+'ABCDE'[j]+'</span>';b.append(opts[o]);b.onclick=()=>{if(r.answers[id])return;let ok=o===correct;r.answers[id]={ok,choice:o};db.results[id]=ok;save();paint()};$('#opts').append(b)})
 paint()}
 function paint(){let id=r.ids[r.pos],a=r.answers[id];if(!a)return
 document.querySelectorAll('.option').forEach((b,j)=>{b.disabled=true;let o=r.orders[id][j],ok=o===Q[id][2];if(ok||a.choice===o){b.classList.add(ok?'good':'bad');b.insertAdjacentHTML('beforeend',icon(ok?'yes':'no'))}})
-$('#feed').textContent=a.ok?t('Верно!','Дұрыс!'):t('Ошибка','Қате');updateNext();if(!$('#tip').hidden)showAnswer()}
+$('#feed').textContent=a.ok?t('Верно!','Дұрыс!'):t('Ошибка','Қате');updateNext();document.querySelector('.reveal')?.classList.remove('reveal');$('#help').setAttribute('aria-pressed','false')}
 function updateNext(){
 let count=r.ids.filter(i=>!r.answers[i]).length
 $('#next').innerHTML=(r.pos<r.ids.length-1?t('Далее','Келесі'):count?t('Без ответа','Жауапсыз')+' · '+count:t('Завершить','Аяқтау'))+icon('arrow')
 }
 function hint(){
-let id=r.ids[r.pos],tip=$('#tip')
-tip.hidden=!tip.hidden
-$('#help').setAttribute('aria-expanded',!tip.hidden)
-if(tip.hidden)return
-if(r.answers[id])return showAnswer()
-let j=r.orders[id].indexOf(Q[id][2]),other=(j+1+(id%4))%5
-let pair=[j,other].sort().map(x=>'ABCDE'[x])
-tip.innerHTML='<b>'+t('Остаются два варианта','Екі нұсқа қалды')+' · '+pair.join(' / ')+'</b><button onclick="showAnswer()">'+t('Показать ответ','Жауапты көрсету')+'</button>'
-}
-function showAnswer(){
-let id=r.ids[r.pos],a=Q[id][2]
-$('#tip').textContent=t('Правильный ответ','Дұрыс жауап')+' · '+'ABCDE'[r.orders[id].indexOf(a)]+' — '+Q[id][1][a]
+const id=r.ids[r.pos],b=document.querySelectorAll('.option')[r.orders[id].indexOf(Q[id][2])]
+if(!r.answers[id]){b.classList.add('reveal');$('#help').setAttribute('aria-pressed','true')}
+let box=b.getBoundingClientRect()
+if(box.bottom>$('.paper .actions').getBoundingClientRect().top||box.top<0)b.scrollIntoView({block:'center',behavior:db.noanim?'instant':'smooth'})
 }
 function moveToQuestion(i){
 if(i<0||i>r.ids.length)return
